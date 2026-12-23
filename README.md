@@ -9,7 +9,7 @@
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Deployed-2ea44f?style=for-the-badge&logo=github&logoColor=white)](#live-deployment)
 
-**Course:** Web Development: HTML, CSS, and JavaScript (`RU-100-01-00002-V2`)  
+**Course:** Web Development: HTML, CSS, and JavaScript
 **Institution:** Rungta International Skills University, Bhilai (SCSE)
 
 </div>
@@ -38,13 +38,7 @@ This repository contains all five unit-wise lab practicals for **Set B**, organi
 
 Once GitHub Pages is enabled (`Settings` → `Pages` → `main` branch → `/ (root)`), your friend's live Unit 5 website will be accessible at:
 
-```text
-https://<FRIEND_GITHUB_USERNAME>.github.io/web-dev-practicals-set-b/unit-5-event-site/
-```
 
-> *Replace `<FRIEND_GITHUB_USERNAME>` with the actual GitHub username after creating the repository.*
-
----
 
 ## 🗂️ Project Structure
 
