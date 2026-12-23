@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HackSprint Registration</title>
+</head>
+<body>
+  <h1>HackSprint 2027</h1>
+  <p>Register for our inter-department coding, web design, and quiz event held at the Innovation Lab.</p>
+
+  <form action="#" method="post">
+    <p>
+      <label for="sname">Participant Name</label><br>
+      <input type="text" id="sname" name="sname" required>
+    </p>
+
+    <p>
+      <label for="semail">Email Address</label><br>
+      <input type="email" id="semail" name="semail" required>
+    </p>
+
+    <p>
+      <label for="sphone">Phone Number</label><br>
+      <input type="tel" id="sphone" name="sphone" pattern="[0-9]{10}" placeholder="10-digit mobile number" required>
+    </p>
+
+    <p>
+      <label for="sdob">Date of Birth</label><br>
+      <input type="date" id="sdob" name="sdob" required>
+    </p>
+
+    <p>
+      <label for="category">Event Category</label><br>
+      <select id="category" name="category" required>
+        <option value="">-- Choose Category --</option>
+        <option value="web">Web Design</option>
+        <option value="dsa">Problem Solving</option>
+        <option value="poster">Tech Poster</option>
+      </select>
+    </p>
+
+    <p>
+      Entry Type:<br>
+      <label><input type="radio" name="entryType" value="individual" required> Individual</label>
+      <label><input type="radio" name="entryType" value="duo"> Duo</label>
+    </p>
+
+    <p>
+      <label>
+        <input type="checkbox" name="agree" required>
+        I agree to the event terms and conditions
+      </label>
+    </p>
+
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+  </form>
+</body>
+</html>

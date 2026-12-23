@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JS Calculator</title>
+</head>
+<body>
+  <h2>Simple Calculator</h2>
+
+  <input type="number" id="firstVal" placeholder="Enter first number">
+  <input type="number" id="secondVal" placeholder="Enter second number">
+
+  <div style="margin-top: 12px;">
+    <button type="button" id="addBtn">Add</button>
+    <button type="button" id="subBtn">Subtract</button>
+    <button type="button" id="mulBtn">Multiply</button>
+    <button type="button" id="divBtn">Divide</button>
+  </div>
+
+  <p id="resultText">Result: -</p>
+
+  <script>
+    const firstInput = document.getElementById("firstVal");
+    const secondInput = document.getElementById("secondVal");
+    const resultText = document.getElementById("resultText");
+
+    function getNumbers() {
+      const x = parseFloat(firstInput.value);
+      const y = parseFloat(secondInput.value);
+      if (Number.isNaN(x) || Number.isNaN(y)) {
+        return null;
+      }
+      return { x, y };
+    }
+
+    function add(x, y) {
+      return x + y;
+    }
+
+    function subtract(x, y) {
+      return x - y;
+    }
+
+    function multiply(x, y) {
+      return x * y;
+    }
+
+    function divide(x, y) {
+      if (y === 0) {
+        return "Cannot divide by zero";
+      }
+      return x / y;
+    }
+
+    function display(val) {
+      resultText.textContent = "Result: " + val;
+    }
+
+    document.getElementById("addBtn").addEventListener("click", () => {
+      const pair = getNumbers();
+      if (!pair) return display("Please enter both numbers");
+      display(add(pair.x, pair.y));
+    });
+
+    document.getElementById("subBtn").addEventListener("click", () => {
+      const pair = getNumbers();
+      if (!pair) return display("Please enter both numbers");
+      display(subtract(pair.x, pair.y));
+    });
+
+    document.getElementById("mulBtn").addEventListener("click", () => {
+      const pair = getNumbers();
+      if (!pair) return display("Please enter both numbers");
+      display(multiply(pair.x, pair.y));
+    });
+
+    document.getElementById("divBtn").addEventListener("click", () => {
+      const pair = getNumbers();
+      if (!pair) return display("Please enter both numbers");
+      display(divide(pair.x, pair.y));
+    });
+  </script>
+</body>
+</html>
